@@ -1,4 +1,4 @@
-#write  a code to check give word is plaindrome or not
+#write a code to check give word is plaindrome or not
 
 
 
